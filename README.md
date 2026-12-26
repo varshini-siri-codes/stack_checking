@@ -55,6 +55,14 @@ How It Works
 4. Checks whether the brackets match correctly.
 5. If all brackets match and the stack is empty, the expression is balanced.
 
+## Screenshots
+
+### Balanced Expression
+![Balanced Output](screenshots/balanced.png)
+
+### Unbalanced Expression
+![Unbalanced Output](screenshots/unbalanced.png)
+
 Author
 
 Varshini Siri
